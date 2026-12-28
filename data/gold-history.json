@@ -1,1 +1,12 @@
-{"source":"IBJA 916 benchmark","unit":"INR per 10 grams","records":[]}
+{
+  "source": "IBJA 916 benchmark",
+  "unit": "INR per 10 grams",
+  "records": [
+    {
+      "date": "2026-12-28",
+      "am": 114251,
+      "pm": 114266
+    }
+  ],
+  "lastUpdated": "2026-12-28T13:37:08.615Z"
+}
